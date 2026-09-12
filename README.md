@@ -1,6 +1,6 @@
 ## Salut
 
-Je bricole des petits outils qui résolvent des problèmes précis : ceux de ma famille, ceux de l'association de parents d'élèves du collège, et les miens.
+Je bricole des petits outils qui résolvent des problèmes précis : ceux de ma famille, ceux de quelques assos, et les miens.
 
 PHP + SQLite quand ça doit tourner sur un mutualisé, Python quand ça doit tourner en local. Pas de framework, pas de Docker, pas de cloud.
 
